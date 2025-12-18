@@ -1,0 +1,19 @@
+# Django Framework
+Django>=4.2.0
+mysqlclient
+pymysql
+djangorestframework>=3.14.0
+djangorestframework-simplejwt>=5.3.0
+django-cors-headers>=4.3.0
+
+# Machine Learning - DeepFace
+deepface
+opencv-python
+numpy
+pandas
+tf-keras
+tensorflow
+
+# Additional utilities
+python-dotenv
+Pillow
